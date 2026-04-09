@@ -1,0 +1,11 @@
+.DS_Store
+.notebook/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
